@@ -1,0 +1,17 @@
+numpy
+scipy
+pandas
+matplotlib
+mne
+fooof>=1.1.1,<2
+python-picard
+scikit-learn
+psychopy
+PySide6
+pylsl
+sounddevice
+praat-parselmouth>=0.4.7
+# Optional Speech - MBROLA also needs its native engine and a voice database.
+# It is not needed for the gap-deviant MMN stimuli used in this release.
+pycaw; platform_system == "Windows"
+comtypes; platform_system == "Windows"

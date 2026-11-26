@@ -1,0 +1,10 @@
+Place the resting-state completion sound in this folder with this exact name:
+
+    rest_end_gong.wav
+
+The MMN task accepts a mono or stereo PCM/float WAV file. At startup it removes
+DC offset, peak-normalizes the waveform, and scales it to 28 dB SL using the
+participant's calibration (12 dB below the 40 dB SL MMN stimulus setting).
+
+Confirm that the file's license permits its use in the experiment and test the
+resulting sound level with the actual headphones before participant recording.

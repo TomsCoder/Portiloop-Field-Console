@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Portiloop Field Console"
+type: software
+authors:
+  - family-names: "Augereau"
+    given-names: "Thomas M.D."
+    orcid: "https://orcid.org/0000-0001-6175-674X"
+    affiliation: "CLASP (Coffey Lab), Concordia University"
+license: PolyForm-Noncommercial-1.0.0
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+version: "1.0.0"
+abstract: >-
+  Experiment and analysis console for portable EEG (Portiloop) field
+  recordings: auditory MMN, FFR, PVT, cMSIT, resting-state, and questionnaire
+  tasks with LSL recording, signal-quality setup, and MNE-based analyses.
+keywords:
+  - EEG
+  - Portiloop
+  - mismatch negativity
+  - auditory processing
+  - fatigue
+  - field recording

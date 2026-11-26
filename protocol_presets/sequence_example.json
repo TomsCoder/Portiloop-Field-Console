@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "Example pre-post experiment",
+  "steps": [
+    {
+      "task_key": "rest",
+      "suffix": "pre",
+      "parameter_file": ""
+    },
+    {
+      "task_key": "active_training",
+      "suffix": "pre",
+      "parameter_file": ""
+    },
+    {
+      "task_key": "active",
+      "suffix": "pre",
+      "parameter_file": ""
+    },
+    {
+      "task_key": "rest",
+      "suffix": "post",
+      "parameter_file": ""
+    }
+  ]
+}
