@@ -4,7 +4,7 @@
 # Copyright (c) 2026 Thomas M.D. Augereau
 # Developed with AI-assisted code generation; reviewed and validated by the
 # author during pilot data collection.
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Active-MMN hit rates, response times, and trial-based signal detection.
 
 Saved hit/miss outcomes remain authoritative. A false-alarm press counts toward

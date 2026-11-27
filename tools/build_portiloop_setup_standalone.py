@@ -4,7 +4,7 @@
 # Copyright (c) 2026 Thomas M.D. Augereau
 # Developed with AI-assisted code generation; reviewed and validated by the
 # author during pilot data collection.
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Build the shareable single-file Portiloop setup console."""
 
 from __future__ import annotations
@@ -91,7 +91,7 @@ def build_source() -> str:
 # Copyright (c) 2026 Thomas M.D. Augereau
 # Developed with AI-assisted code generation; reviewed and validated by the
 # author during pilot data collection.
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Standalone Portiloop setup and signal-quality console.
 
 Generated from the modular TMDA-PAV source. Do not edit this generated file;

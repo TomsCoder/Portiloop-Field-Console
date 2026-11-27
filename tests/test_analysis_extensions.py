@@ -4,7 +4,7 @@
 # Copyright (c) 2026 Thomas M.D. Augereau
 # Developed with AI-assisted code generation; reviewed and validated by the
 # author during pilot data collection.
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Numerical and export checks for pooled ERP, spectra and cMSIT time courses."""
 
 from pathlib import Path

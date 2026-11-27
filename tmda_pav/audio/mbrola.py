@@ -4,7 +4,7 @@
 # Copyright (c) 2026 Thomas M.D. Augereau
 # Developed with AI-assisted code generation; reviewed and validated by the
 # author during pilot data collection.
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Recorded-diphone CV synthesis with MBROLA (Dutoit et al., 1996).
 
 MBROLA supplies transitions from a voice database. This adapter writes its

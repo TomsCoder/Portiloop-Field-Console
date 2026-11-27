@@ -9,18 +9,16 @@
   the author's direction. The author reviewed it and validated the tasks,
   recordings, and analyses during pilot data collection; the automated tests
   in `tests/` cover the core logic.
-- **License:** [PolyForm Noncommercial 1.0.0](LICENSE). The source is
-  openly available and free to use, modify, and share for research,
-  teaching, and other noncommercial purposes; commercial use is not
-  permitted. Because of this restriction, it is source-available rather than
-  OSI-approved "open source". Each script carries an
-  `SPDX-License-Identifier` line.
+- **License:** [MIT](LICENSE). The source is free to use, modify, and
+  redistribute, including commercially, provided the copyright and license
+  notice are kept. Each script carries an `SPDX-License-Identifier: MIT`
+  line.
 - **Citation:** see [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this
   repository" button).
 
 ## Repository Layout
 
-This `eLife` branch contains only the tasks and analyses used for the
+This repository contains only the tasks and analyses used for the
 published data: sensation-level (SL) calibration, computer audio-latency
 calibration, active (with practice) and passive gap-deviant MMN, and
 eyes-closed resting state, recorded through the experiment console, sequencer,

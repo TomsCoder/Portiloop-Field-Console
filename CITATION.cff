@@ -7,13 +7,13 @@ authors:
     given-names: "Thomas M.D."
     orcid: "https://orcid.org/0000-0001-6175-674X"
     affiliation: "CLASP (Coffey Lab), Concordia University"
-license: PolyForm-Noncommercial-1.0.0
-license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+license: MIT
 version: "1.0.0"
 abstract: >-
   Experiment and analysis console for portable EEG (Portiloop) field
-  recordings: auditory MMN, FFR, PVT, cMSIT, resting-state, and questionnaire
-  tasks with LSL recording, signal-quality setup, and MNE-based analyses.
+  recordings: sensation-level and audio-latency calibration, active and
+  passive gap-deviant MMN, and resting-state tasks with LSL recording,
+  signal-quality setup, and MNE-based analyses.
 keywords:
   - EEG
   - Portiloop
